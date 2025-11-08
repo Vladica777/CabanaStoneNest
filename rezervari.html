@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rezervă cazare la Cabana Cuibul de Piatră - Completează formularul și te contactăm în cel mai scurt timp.">
+    <title>Rezervari - Cabana Cuibul de Piatră</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+    <a href="#main-content" class="skip-to-content">Salt la conținut</a>
+    
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-bar-left">
+                <span><i class="fas fa-map-marker-alt"></i> Călimănești, Județul Vâlcea</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:+40XXXXXXXXX"><i class="fas fa-phone"></i> +40 XXX XXX XXX</a>
+                <a href="mailto:contact@stonenest.ro"><i class="fas fa-envelope"></i> contact@stonenest.ro</a>
+            </div>
+        </div>
+    </div>
+    
+    <header>
+        <nav class="main-nav">
+            <ul class="nav-left">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pensiune.html">Pensiune</a></li>
+                <li><a href="atractii.html">Atractii turistice</a></li>
+            </ul>
+            <a href="index.html" class="logo-center">
+                <i class="fas fa-home"></i>
+                <span>Cuibul de Piatră</span>
+            </a>
+            <ul class="nav-right">
+                <li><a href="galerie.html">Galerie foto</a></li>
+                <li><a href="rezervari.html">Rezervari</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button id="hamburger" aria-label="Meniu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+        <div id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pensiune.html">Pensiune</a></li>
+                <li><a href="atractii.html">Atractii turistice</a></li>
+                <li><a href="galerie.html">Galerie foto</a></li>
+                <li><a href="rezervari.html">Rezervari</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 50vh; min-height: 400px;" id="main-content">
+        <div class="hero-content">
+            <h1>Rezervă Cazarea</h1>
+            <p>Completează formularul și te contactăm imediat</p>
+        </div>
+    </section>
+
+    <div class="breadcrumbs">
+        <div class="breadcrumbs-content">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Rezervari</span>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">Formular Rezervare</h2>
+            <p class="section-subtitle">Completează datele și te contactăm în cel mai scurt timp</p>
+            
+            <div class="contact-grid">
+                <!-- Formular -->
+                <form action="#" method="POST" style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                    <div class="form-group">
+                        <label for="nume">Nume complet *</label>
+                        <input type="text" id="nume" name="nume" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefon">Telefon *</label>
+                        <input type="tel" id="telefon" name="telefon" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkin">Check-in *</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkout">Check-out *</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="persoane">Număr persoane *</label>
+                        <input type="number" id="persoane" name="persoane" min="1" max="17" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="unitate">Tip unitate preferată</label>
+                        <select id="unitate" name="unitate">
+                            <option value="">Selectează</option>
+                            <option value="apartament">Apartament</option>
+                            <option value="studio">Studio</option>
+                            <option value="oricare">Oricare disponibil</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mesaj">Mesaj suplimentar</label>
+                        <textarea id="mesaj" name="mesaj" rows="4"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="width: 100%; cursor: pointer;">
+                        <i class="fas fa-paper-plane"></i> Trimite cererea
+                    </button>
+                </form>
+                
+                <!-- Info contact -->
+                <div class="contact-info">
+                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 1rem;">Date de Contact</h3>
+                    <p style="margin-bottom: 2rem;">Ne poți contacta direct telefonic sau prin email pentru rezervări urgente.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <a href="tel:+40XXXXXXXXX">+40 XXX XXX XXX</a>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 0.3rem;">Disponibili 9:00 - 21:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:contact@stonenest.ro">contact@stonenest.ro</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresă</h4>
+                            <p>Călimănești<br>Județul Vâlcea, România</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: var(--warm-beige); border-radius: 8px;">
+                        <h4 style="margin-bottom: 0.5rem;">💡 Sfat</h4>
+                        <p style="font-size: 0.95rem;">Pentru perioade lungi sau grup mare, contactează-ne direct pentru oferte personalizate!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-home"></i>
+                <span>Cuibul de Piatră</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="pensiune.html">Pensiune</a>
+                <a href="atractii.html">Atracții</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="rezervari.html">Rezervări</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cabana Cuibul de Piatră · Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

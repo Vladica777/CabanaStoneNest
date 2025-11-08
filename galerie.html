@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galerie foto Cabana Cuibul de Piatră cu carousel elegant pentru fiecare apartament.">
+    <title>Galerie Foto - Cabana Cuibul de Piatră</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+    <a href="#main-content" class="skip-to-content">Salt la conținut</a>
+    
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-bar-left">
+                <span><i class="fas fa-map-marker-alt"></i> Călimănești, Județul Vâlcea</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:+40XXXXXXXXX"><i class="fas fa-phone"></i> +40 XXX XXX XXX</a>
+                <a href="mailto:contact@stonenest.ro"><i class="fas fa-envelope"></i> contact@stonenest.ro</a>
+            </div>
+        </div>
+    </div>
+    
+    <header>
+        <nav class="main-nav">
+            <ul class="nav-left">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pensiune.html">Pensiune</a></li>
+                <li><a href="atractii.html">Atractii turistice</a></li>
+            </ul>
+            
+            <a href="index.html" class="logo-center">
+                <i class="fas fa-home"></i>
+                <span>Cuibul de Piatră</span>
+            </a>
+            
+            <ul class="nav-right">
+                <li><a href="galerie.html">Galerie foto</a></li>
+                <li><a href="rezervari.html">Rezervari</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <button id="hamburger" aria-label="Meniu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        
+        <div id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pensiune.html">Pensiune</a></li>
+                <li><a href="atractii.html">Atractii turistice</a></li>
+                <li><a href="galerie.html">Galerie foto</a></li>
+                <li><a href="rezervari.html">Rezervari</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 40vh; min-height: 300px;" id="main-content">
+        <div class="hero-content">
+            <h1>Galerie Foto Completă</h1>
+            <p>Explorează spațiile prin carousel elegant</p>
+        </div>
+    </section>
+
+    <div class="breadcrumbs">
+        <div class="breadcrumbs-content">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Galerie</span>
+        </div>
+    </div>
+
+    <section style="padding: 5rem 2rem;">
+        <div class="container">
+            
+            <!-- Apartament 1 - CAROUSEL -->
+            <h2 class="section-title">Apartament 1</h2>
+            <p class="section-subtitle">Scroll orizontal prin imagini</p>
+            
+            <div class="gallery-carousel">
+                <button class="carousel-nav prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 1/cabana-stone-nest-baie-lux-chiuveta-vas-accesorii-aurii.webp" 
+                           data-gallery="apartament1">
+                            <img src="assets/img/ap 1/cabana-stone-nest-baie-lux-chiuveta-vas-accesorii-aurii.webp" 
+                                 alt="Baie lux" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 1/cabana-stone-nest-dormitor-perete-piatra-finisaje-rustice.webp" 
+                           data-gallery="apartament1">
+                            <img src="assets/img/ap 1/cabana-stone-nest-dormitor-perete-piatra-finisaje-rustice.webp" 
+                                 alt="Dormitor rustic" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 1/cabana-stone-nest-hol-scara-parchet-lemn-lustruita.webp" 
+                           data-gallery="apartament1">
+                            <img src="assets/img/ap 1/cabana-stone-nest-hol-scara-parchet-lemn-lustruita.webp" 
+                                 alt="Hol cu scară" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 1/cabana-stone-nest-living-modern-interior-terasa.webp" 
+                           data-gallery="apartament1">
+                            <img src="assets/img/ap 1/cabana-stone-nest-living-modern-interior-terasa.webp" 
+                                 alt="Living modern" loading="lazy">
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav next" aria-label="Următor">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Apartament 2 - CAROUSEL -->
+            <h2 class="section-title" style="margin-top: 5rem;">Apartament 2</h2>
+            
+            <div class="gallery-carousel">
+                <button class="carousel-nav prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 2/cabana-stone-nest-bucatarie-complet-mobilata-design-modern.webp" 
+                           data-gallery="apartament2">
+                            <img src="assets/img/ap 2/cabana-stone-nest-bucatarie-complet-mobilata-design-modern.webp" 
+                                 alt="Bucătărie modernă" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 2/cabana-stone-nest-dormitor-mansarda-tavan-lemn-natural-skylight.webp" 
+                           data-gallery="apartament2">
+                            <img src="assets/img/ap 2/cabana-stone-nest-dormitor-mansarda-tavan-lemn-natural-skylight.webp" 
+                                 alt="Dormitor mansardă" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 2/cabana-stone-nest-living-semineu-decor-traditional-textil.webp" 
+                           data-gallery="apartament2">
+                            <img src="assets/img/ap 2/cabana-stone-nest-living-semineu-decor-traditional-textil.webp" 
+                                 alt="Living cu șemineu" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 2/cabana-stone-nest-living-spatios-fotolii-catifea-perdele-naturale.webp" 
+                           data-gallery="apartament2">
+                            <img src="assets/img/ap 2/cabana-stone-nest-living-spatios-fotolii-catifea-perdele-naturale.webp" 
+                                 alt="Living spațios" loading="lazy">
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav next" aria-label="Următor">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Apartament 3 - CAROUSEL -->
+            <h2 class="section-title" style="margin-top: 5rem;">Apartament 3</h2>
+            
+            <div class="gallery-carousel">
+                <button class="carousel-nav prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 3/cabana-stone-nest-bucatarie-blat-marmura-electrocasnice-moderne.webp" 
+                           data-gallery="apartament3">
+                            <img src="assets/img/ap 3/cabana-stone-nest-bucatarie-blat-marmura-electrocasnice-moderne.webp" 
+                                 alt="Bucătărie lux" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 3/cabana-stone-nest-camera-relaxare-semineu-lemn-design-modern.webp" 
+                           data-gallery="apartament3">
+                            <img src="assets/img/ap 3/cabana-stone-nest-camera-relaxare-semineu-lemn-design-modern.webp" 
+                                 alt="Cameră relaxare" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 3/cabana-stone-nest-dormitor-matrimonial-birou-televizor-terasa.webp" 
+                           data-gallery="apartament3">
+                            <img src="assets/img/ap 3/cabana-stone-nest-dormitor-matrimonial-birou-televizor-terasa.webp" 
+                                 alt="Dormitor matrimonial" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/ap 3/cabana-stone-nest-living-dining-lada-traditionala-decor-etnic.webp" 
+                           data-gallery="apartament3">
+                            <img src="assets/img/ap 3/cabana-stone-nest-living-dining-lada-traditionala-decor-etnic.webp" 
+                                 alt="Living & Dining" loading="lazy">
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav next" aria-label="Următor">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Studio 1 - CAROUSEL -->
+            <h2 class="section-title" style="margin-top: 5rem;">Studio 1</h2>
+            
+            <div class="gallery-carousel">
+                <button class="carousel-nav prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <a href="assets/img/studio 1/cabana-stone-nest-baie-design-oglinda-organica-negru-mat-dus-walk-in.webp" 
+                           data-gallery="studio1">
+                            <img src="assets/img/studio 1/cabana-stone-nest-baie-design-oglinda-organica-negru-mat-dus-walk-in.webp" 
+                                 alt="Baie modernă" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/studio 1/cabana-stone-nest-dormitor-pat-dublu-iluminat-ambiental-acces-exterior.webp" 
+                           data-gallery="studio1">
+                            <img src="assets/img/studio 1/cabana-stone-nest-dormitor-pat-dublu-iluminat-ambiental-acces-exterior.webp" 
+                                 alt="Dormitor" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/studio 1/cabana-stone-nest-hol-etaj-scara-parchet-gresie.webp" 
+                           data-gallery="studio1">
+                            <img src="assets/img/studio 1/cabana-stone-nest-hol-etaj-scara-parchet-gresie.webp" 
+                                 alt="Hol etaj" loading="lazy">
+                        </a>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <a href="assets/img/studio 1/cabana-stone-nest-living-canape-extensibil-zona-dining.webp" 
+                           data-gallery="studio1">
+                            <img src="assets/img/studio 1/cabana-stone-nest-living-canape-extensibil-zona-dining.webp" 
+                                 alt="Living cu canapea extensibilă" loading="lazy">
+                        </a>
+                    </div>
+                </div>
+                
+                <button class="carousel-nav next" aria-label="Următor">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- CTA -->
+            <div style="text-align: center; margin-top: 5rem;">
+                <h3 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1rem;">Ți-au plăcut spațiile?</h3>
+                <p style="margin-bottom: 2rem; font-size: 1.1rem;">Rezervă acum și bucură-te de confort</p>
+                <div class="hero-buttons">
+                    <a href="rezervari.html" class="btn-primary">
+                        <i class="fas fa-calendar-check"></i> Rezervă acum
+                    </a>
+                    <a href="contact.html" class="btn-secondary">
+                        <i class="fas fa-phone"></i> Contactează-ne
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-home"></i>
+                <span>Cuibul de Piatră</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="pensiune.html">Pensiune</a>
+                <a href="atractii.html">Atracții</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="rezervari.html">Rezervări</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cabana Cuibul de Piatră · Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    
+</body>
+</html>

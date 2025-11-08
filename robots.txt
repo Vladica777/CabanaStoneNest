@@ -1,0 +1,10 @@
+# robots.txt pentru Cabana Cuibul de Piatră
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.stonenest.ro/sitemap.xml
+
+# Blocări opționale (foldere admin, dacă există)
+# Disallow: /admin/
+# Disallow: /private/
